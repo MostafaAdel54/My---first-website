@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحتي المتكاملة</title>
+    
+    <style>
+        /* تنسيق الصفحة بالكامل */
+        body {
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* تصميم البطاقة الرئيسية */
+        .card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 350px;
+            transition: background-color 0.5s, transform 0.3s; /* حركة ناعمة */
+        }
+
+        /* تأثير عند مرور الماوس فوق البطاقة */
+        .card:hover {
+            transform: translateY(-5px); /* رفع البطاقة قليلاً للأعلى */
+        }
+        
+        /* تنسيق العنوان */
+        .card h1 {
+            color: #333;
+        }
+
+        /* تنسيق النص */
+        .card p {
+            color: #666;
+            font-size: 18px;
+        }
+
+        /* تصميم الزر */
+        .card button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        /* تأثير عند مرور الماوس فوق الزر */
+        .card button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card" id="myCard">
+        <h1>مشروعي الأول</h1>
+        <p id="message">هذه الصفحة تجمع HTML, CSS, و JavaScript.</p>
+        <button onclick="changeLook()">اضغط لتغيير المظهر</button>
+    </div>
+
+
+    <script>
+        // هذه الدالة تعمل عند الضغط على الزر
+        function changeLook() {
+            // الوصول إلى عناصر الصفحة عن طريق الـ ID الخاص بها
+            var cardElement = document.getElementById("myCard");
+            var messageElement = document.getElementById("message");
+
+            // تغيير لون خلفية البطاقة
+            cardElement.style.backgroundColor = "#2c3e50"; // لون كحلي غامق
+            
+            // تغيير لون النص وتغيير محتواه
+            messageElement.innerHTML = "تم تغيير المظهر بنجاح!";
+            messageElement.style.color = "#ecf0f1"; // لون أبيض فاتح
+        }
+    </script>
+
+</body>
+</html>
